@@ -1,0 +1,541 @@
+store_name;item;brand;categorie;unit_price;unit;quantity;date;URL_image
+Maxi;Banane;;Fruit;1.49;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.97;un;1;2025-06-05;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.75;L;2;2025-06-05;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.42;g;454;2025-06-05;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.37;g;650;2025-06-05;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.56;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;18.12;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;2.85;g;225;2025-06-05;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.31;ml;284;2025-06-05;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.32;L;2.63;2025-06-05;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.34;g;500;2025-06-05;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.01;g;675;2025-06-05;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.71;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.35;un;1;2025-06-05;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.0;L;2;2025-06-05;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;6.99;g;454;2025-06-05;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;2.97;g;650;2025-06-05;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.22;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;23.71;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.85;g;225;2025-06-05;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.11;ml;284;2025-06-05;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;5.51;L;2.63;2025-06-05;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;2.67;g;500;2025-06-05;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.51;g;675;2025-06-05;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.72;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;2.41;un;1;2025-06-05;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;5.0;L;2;2025-06-05;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.08;g;454;2025-06-05;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.92;g;650;2025-06-05;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.03;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;23.35;kg;1;2025-06-05;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.77;g;225;2025-06-05;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.41;ml;284;2025-06-05;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.71;L;2.63;2025-06-05;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.17;g;500;2025-06-05;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.49;g;675;2025-06-05;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.15;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.34;un;1;2025-06-12;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;3.88;L;2;2025-06-12;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.9;g;454;2025-06-12;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.26;g;650;2025-06-12;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;15.77;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;23.07;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.61;g;225;2025-06-12;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.35;ml;284;2025-06-12;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;6.94;L;2.63;2025-06-12;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;3.03;g;500;2025-06-12;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;2.8;g;675;2025-06-12;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.38;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.24;un;1;2025-06-12;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.18;L;2;2025-06-12;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.4;g;454;2025-06-12;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.6;g;650;2025-06-12;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.21;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;24.85;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;2.82;g;225;2025-06-12;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.39;ml;284;2025-06-12;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.73;L;2.63;2025-06-12;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.32;g;500;2025-06-12;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.43;g;675;2025-06-12;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.67;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;2.31;un;1;2025-06-12;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;5.18;L;2;2025-06-12;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.21;g;454;2025-06-12;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.65;g;650;2025-06-12;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.96;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;17.85;kg;1;2025-06-12;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.73;g;225;2025-06-12;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.39;ml;284;2025-06-12;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.59;L;2.63;2025-06-12;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.18;g;500;2025-06-12;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.5;g;675;2025-06-12;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.56;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.08;un;1;2025-06-19;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.64;L;2;2025-06-19;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;6.47;g;454;2025-06-19;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.38;g;650;2025-06-19;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;12.0;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;22.28;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;2.52;g;225;2025-06-19;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.35;ml;284;2025-06-19;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.2;L;2.63;2025-06-19;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.94;g;500;2025-06-19;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;3.18;g;675;2025-06-19;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.72;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;2.56;un;1;2025-06-19;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.11;L;2;2025-06-19;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.03;g;454;2025-06-19;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.7;g;650;2025-06-19;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.76;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;24.8;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.74;g;225;2025-06-19;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.4;ml;284;2025-06-19;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.71;L;2.63;2025-06-19;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;2.28;g;500;2025-06-19;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.25;g;675;2025-06-19;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.64;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;2.68;un;1;2025-06-19;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.9;L;2;2025-06-19;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;6.48;g;454;2025-06-19;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.57;g;650;2025-06-19;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.44;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;18.6;kg;1;2025-06-19;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.9;g;225;2025-06-19;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.17;ml;284;2025-06-19;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;6.01;L;2.63;2025-06-19;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.23;g;500;2025-06-19;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.47;g;675;2025-06-19;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.52;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.99;un;1;2025-06-26;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.62;L;2;2025-06-26;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.47;g;454;2025-06-26;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.24;g;650;2025-06-26;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.05;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;17.5;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;2.83;g;225;2025-06-26;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.31;ml;284;2025-06-26;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.25;L;2.63;2025-06-26;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.22;g;500;2025-06-26;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.18;g;675;2025-06-26;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.61;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.17;un;1;2025-06-26;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.03;L;2;2025-06-26;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.1;g;454;2025-06-26;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.48;g;650;2025-06-26;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.01;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;24.45;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;2.86;g;225;2025-06-26;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.38;ml;284;2025-06-26;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;6.08;L;2.63;2025-06-26;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;2.34;g;500;2025-06-26;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;3.31;g;675;2025-06-26;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.65;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.21;un;1;2025-06-26;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.49;L;2;2025-06-26;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;6.69;g;454;2025-06-26;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.67;g;650;2025-06-26;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;16.94;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;24.63;kg;1;2025-06-26;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.74;g;225;2025-06-26;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.45;ml;284;2025-06-26;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.72;L;2.63;2025-06-26;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;2.55;g;500;2025-06-26;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.26;g;675;2025-06-26;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.55;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.08;un;1;2025-07-03;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.69;L;2;2025-07-03;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.45;g;454;2025-07-03;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;2.55;g;650;2025-07-03;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;11.65;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;21.83;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.6;g;225;2025-07-03;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.02;ml;284;2025-07-03;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;5.31;L;2.63;2025-07-03;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.19;g;500;2025-07-03;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.03;g;675;2025-07-03;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.71;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.38;un;1;2025-07-03;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;3.71;L;2;2025-07-03;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.54;g;454;2025-07-03;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.61;g;650;2025-07-03;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;12.55;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;24.53;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.96;g;225;2025-07-03;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.37;ml;284;2025-07-03;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;5.34;L;2.63;2025-07-03;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.27;g;500;2025-07-03;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.34;g;675;2025-07-03;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.61;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.36;un;1;2025-07-03;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;5.11;L;2;2025-07-03;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.41;g;454;2025-07-03;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.58;g;650;2025-07-03;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;14.12;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;23.67;kg;1;2025-07-03;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.94;g;225;2025-07-03;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.37;ml;284;2025-07-03;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.87;L;2.63;2025-07-03;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.38;g;500;2025-07-03;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.4;g;675;2025-07-03;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.55;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.14;un;1;2025-07-10;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;3.22;L;2;2025-07-10;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.8;g;454;2025-07-10;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;2.46;g;650;2025-07-10;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.04;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;22.65;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.66;g;225;2025-07-10;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.32;ml;284;2025-07-10;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.22;L;2.63;2025-07-10;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.94;g;500;2025-07-10;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.17;g;675;2025-07-10;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.7;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.18;un;1;2025-07-10;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.06;L;2;2025-07-10;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.13;g;454;2025-07-10;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.73;g;650;2025-07-10;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;13.47;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;23.79;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.83;g;225;2025-07-10;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.37;ml;284;2025-07-10;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.5;L;2.63;2025-07-10;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.36;g;500;2025-07-10;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.31;g;675;2025-07-10;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.65;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.24;un;1;2025-07-10;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.66;L;2;2025-07-10;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.55;g;454;2025-07-10;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.88;g;650;2025-07-10;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.82;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;24.18;kg;1;2025-07-10;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.71;g;225;2025-07-10;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.45;ml;284;2025-07-10;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.88;L;2.63;2025-07-10;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.18;g;500;2025-07-10;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.38;g;675;2025-07-10;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.58;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.11;un;1;2025-07-17;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.53;L;2;2025-07-17;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.72;g;454;2025-07-17;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.3;g;650;2025-07-17;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.34;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;18.16;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;2.63;g;225;2025-07-17;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.02;ml;284;2025-07-17;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.18;L;2.63;2025-07-17;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;3.03;g;500;2025-07-17;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;2.97;g;675;2025-07-17;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.67;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.3;un;1;2025-07-17;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.12;L;2;2025-07-17;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.22;g;454;2025-07-17;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;2.56;g;650;2025-07-17;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.2;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;16.98;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.87;g;225;2025-07-17;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.44;ml;284;2025-07-17;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.78;L;2.63;2025-07-17;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.38;g;500;2025-07-17;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;3.27;g;675;2025-07-17;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.72;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;2.55;un;1;2025-07-17;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;4.93;L;2;2025-07-17;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;7.09;g;454;2025-07-17;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.52;g;650;2025-07-17;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;12.67;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;19.88;kg;1;2025-07-17;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.83;g;225;2025-07-17;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.46;ml;284;2025-07-17;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.82;L;2.63;2025-07-17;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.37;g;500;2025-07-17;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.26;g;675;2025-07-17;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.56;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.05;un;1;2025-07-24;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.81;L;2;2025-07-24;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.64;g;454;2025-07-24;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;2.32;g;650;2025-07-24;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.25;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;16.31;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.62;g;225;2025-07-24;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.35;ml;284;2025-07-24;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.09;L;2.63;2025-07-24;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.33;g;500;2025-07-24;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.03;g;675;2025-07-24;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.65;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.33;un;1;2025-07-24;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.14;L;2;2025-07-24;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.62;g;454;2025-07-24;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;2.6;g;650;2025-07-24;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.63;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;24.3;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.72;g;225;2025-07-24;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.37;ml;284;2025-07-24;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;6.37;L;2.63;2025-07-24;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;2.61;g;500;2025-07-24;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.51;g;675;2025-07-24;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.61;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.2;un;1;2025-07-24;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;4.9;L;2;2025-07-24;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.12;g;454;2025-07-24;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.62;g;650;2025-07-24;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;12.59;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;23.67;kg;1;2025-07-24;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.95;g;225;2025-07-24;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.42;ml;284;2025-07-24;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.84;L;2.63;2025-07-24;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.34;g;500;2025-07-24;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;3.55;g;675;2025-07-24;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.22;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.0;un;1;2025-07-31;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.68;L;2;2025-07-31;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.68;g;454;2025-07-31;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;2.39;g;650;2025-07-31;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.58;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;15.75;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.61;g;225;2025-07-31;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.31;ml;284;2025-07-31;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.21;L;2.63;2025-07-31;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.32;g;500;2025-07-31;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.17;g;675;2025-07-31;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.69;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.28;un;1;2025-07-31;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;4.87;L;2;2025-07-31;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.26;g;454;2025-07-31;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.61;g;650;2025-07-31;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.05;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;24.92;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.13;g;225;2025-07-31;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.39;ml;284;2025-07-31;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;5.79;L;2.63;2025-07-31;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.18;g;500;2025-07-31;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.24;g;675;2025-07-31;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.66;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;2.54;un;1;2025-07-31;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;4.97;L;2;2025-07-31;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.05;g;454;2025-07-31;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.92;g;650;2025-07-31;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;12.21;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;24.02;kg;1;2025-07-31;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;2.98;g;225;2025-07-31;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.42;ml;284;2025-07-31;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;5.69;L;2.63;2025-07-31;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;2.72;g;500;2025-07-31;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.39;g;675;2025-07-31;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.19;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.13;un;1;2025-08-07;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;3.49;L;2;2025-08-07;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;6.83;g;454;2025-08-07;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;2.61;g;650;2025-08-07;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;15.77;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;17.08;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.47;g;225;2025-08-07;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.35;ml;284;2025-08-07;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;5.58;L;2.63;2025-08-07;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;3.08;g;500;2025-08-07;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.14;g;675;2025-08-07;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.69;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;2.27;un;1;2025-08-07;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;3.86;L;2;2025-08-07;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.6;g;454;2025-08-07;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;2.56;g;650;2025-08-07;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.75;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;16.83;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.83;g;225;2025-08-07;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.39;ml;284;2025-08-07;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.54;L;2.63;2025-08-07;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.21;g;500;2025-08-07;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.34;g;675;2025-08-07;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.7;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.31;un;1;2025-08-07;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.64;L;2;2025-08-07;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;6.43;g;454;2025-08-07;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;2.75;g;650;2025-08-07;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.62;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;18.98;kg;1;2025-08-07;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.94;g;225;2025-08-07;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.16;ml;284;2025-08-07;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.43;L;2.63;2025-08-07;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.23;g;500;2025-08-07;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.36;g;675;2025-08-07;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.59;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;3.08;un;1;2025-08-14;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.71;L;2;2025-08-14;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;6.08;g;454;2025-08-14;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.28;g;650;2025-08-14;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.21;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;23.09;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.43;g;225;2025-08-14;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.08;ml;284;2025-08-14;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;6.85;L;2.63;2025-08-14;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.11;g;500;2025-08-14;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;2.88;g;675;2025-08-14;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.34;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;2.42;un;1;2025-08-14;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;4.14;L;2;2025-08-14;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.56;g;454;2025-08-14;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.5;g;650;2025-08-14;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.55;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;19.82;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.88;g;225;2025-08-14;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;0.99;ml;284;2025-08-14;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.68;L;2.63;2025-08-14;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.24;g;500;2025-08-14;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.38;g;675;2025-08-14;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.28;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.34;un;1;2025-08-14;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.67;L;2;2025-08-14;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.25;g;454;2025-08-14;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.69;g;650;2025-08-14;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.0;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;18.19;kg;1;2025-08-14;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.95;g;225;2025-08-14;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.37;ml;284;2025-08-14;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.71;L;2.63;2025-08-14;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;2.56;g;500;2025-08-14;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;3.32;g;675;2025-08-14;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.58;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.11;un;1;2025-08-21;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.81;L;2;2025-08-21;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;6.3;g;454;2025-08-21;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;2.75;g;650;2025-08-21;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;15.87;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;17.62;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;2.86;g;225;2025-08-21;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.33;ml;284;2025-08-21;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.09;L;2.63;2025-08-21;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.3;g;500;2025-08-21;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;2.88;g;675;2025-08-21;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.72;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.23;un;1;2025-08-21;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.06;L;2;2025-08-21;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.42;g;454;2025-08-21;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;2.61;g;650;2025-08-21;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;13.61;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;23.79;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;3.84;g;225;2025-08-21;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.03;ml;284;2025-08-21;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.68;L;2.63;2025-08-21;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.23;g;500;2025-08-21;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;3.46;g;675;2025-08-21;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.69;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.3;un;1;2025-08-21;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.65;L;2;2025-08-21;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.25;g;454;2025-08-21;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.5;g;650;2025-08-21;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;14.25;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;19.51;kg;1;2025-08-21;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;2.92;g;225;2025-08-21;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.37;ml;284;2025-08-21;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;6.32;L;2.63;2025-08-21;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.21;g;500;2025-08-21;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.29;g;675;2025-08-21;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.14;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.19;un;1;2025-08-28;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;4.77;L;2;2025-08-28;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.8;g;454;2025-08-28;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.31;g;650;2025-08-28;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.41;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;21.69;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.44;g;225;2025-08-28;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.28;ml;284;2025-08-28;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.0;L;2.63;2025-08-28;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;2.94;g;500;2025-08-28;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.04;g;675;2025-08-28;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.66;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.22;un;1;2025-08-28;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.2;L;2;2025-08-28;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;7.72;g;454;2025-08-28;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.54;g;650;2025-08-28;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.89;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;19.39;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;2.79;g;225;2025-08-28;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.17;ml;284;2025-08-28;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.58;L;2.63;2025-08-28;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;3.28;g;500;2025-08-28;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;3.31;g;675;2025-08-28;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.71;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.26;un;1;2025-08-28;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.83;L;2;2025-08-28;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.58;g;454;2025-08-28;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.64;g;650;2025-08-28;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.28;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;17.05;kg;1;2025-08-28;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;3.87;g;225;2025-08-28;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.0;ml;284;2025-08-28;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.48;L;2.63;2025-08-28;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.36;g;500;2025-08-28;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.29;g;675;2025-08-28;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.49;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.95;un;1;2025-09-04;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;3.74;L;2;2025-09-04;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;8.62;g;454;2025-09-04;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.31;g;650;2025-09-04;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;15.97;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;15.59;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.51;g;225;2025-09-04;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;1.32;ml;284;2025-09-04;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;5.53;L;2.63;2025-09-04;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;3.04;g;500;2025-09-04;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;4.16;g;675;2025-09-04;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.62;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.29;un;1;2025-09-04;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;4.91;L;2;2025-09-04;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;6.77;g;454;2025-09-04;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.64;g;650;2025-09-04;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;17.38;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;19.37;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;2.72;g;225;2025-09-04;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.45;ml;284;2025-09-04;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.5;L;2.63;2025-09-04;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;2.64;g;500;2025-09-04;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;3.23;g;675;2025-09-04;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.67;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.39;un;1;2025-09-04;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;5.02;L;2;2025-09-04;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;7.08;g;454;2025-09-04;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.6;g;650;2025-09-04;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.17;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;24.25;kg;1;2025-09-04;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;2.99;g;225;2025-09-04;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.43;ml;284;2025-09-04;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.49;L;2.63;2025-09-04;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.32;g;500;2025-09-04;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.27;g;675;2025-09-04;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Maxi;Banane;;Fruit;1.18;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Maxi;Brocoli;;Légume;2.98;un;1;2025-09-11;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Maxi;Lait 2%;Québon;Produits laitiers;3.47;L;2;2025-09-11;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Maxi;Beurre salé;Lactantia;Produits laitiers;6.42;g;454;2025-09-11;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Maxi;Yogourt Vanille;Iögo;Produits laitiers;3.45;g;650;2025-09-11;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Maxi;Boeuf haché maigre;;Viande;16.52;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Maxi;Poitrine de poulet;;Viande;22.7;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Maxi;Craquelins Vinta;Dare;Grignotines;3.49;g;225;2025-09-11;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Maxi;Soupe Tomates;Campbell's;Conserves;0.96;ml;284;2025-09-11;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Maxi;Jus d'orange;Tropicana;Jus;7.01;L;2.63;2025-09-11;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Maxi;Spaghetti;Catelli;Épicerie;3.03;g;500;2025-09-11;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Maxi;Pain blanc tranché;Pom;Boulangerie;3.06;g;675;2025-09-11;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+Metro;Banane;;Fruit;1.64;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+Metro;Brocoli;;Légume;3.18;un;1;2025-09-11;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+Metro;Lait 2%;Québon;Produits laitiers;5.02;L;2;2025-09-11;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+Metro;Beurre salé;Lactantia;Produits laitiers;9.29;g;454;2025-09-11;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+Metro;Yogourt Vanille;Iögo;Produits laitiers;3.69;g;650;2025-09-11;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+Metro;Boeuf haché maigre;;Viande;16.97;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+Metro;Poitrine de poulet;;Viande;23.82;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+Metro;Craquelins Vinta;Dare;Grignotines;2.9;g;225;2025-09-11;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+Metro;Soupe Tomates;Campbell's;Conserves;1.43;ml;284;2025-09-11;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+Metro;Jus d'orange;Tropicana;Jus;7.43;L;2.63;2025-09-11;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+Metro;Spaghetti;Catelli;Épicerie;2.29;g;500;2025-09-11;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+Metro;Pain blanc tranché;Pom;Boulangerie;4.43;g;675;2025-09-11;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
+IGA;Banane;;Fruit;1.24;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20175355001_KG/fr/1/20175355001_enfr_front_v1_800.png
+IGA;Brocoli;;Légume;3.2;un;1;2025-09-11;https://digital.loblaws.ca/PCX/21121560001_EA/fr/1/21121560001_enfr_front_800.png
+IGA;Lait 2%;Québon;Produits laitiers;3.92;L;2;2025-09-11;https://digital.loblaws.ca/PCX/20092676_EA/fr/1/20092676_enfr_front_800.png
+IGA;Beurre salé;Lactantia;Produits laitiers;9.39;g;454;2025-09-11;https://digital.loblaws.ca/PCX/20316544001_EA/fr/1/20316544001_enfr_front_800.png
+IGA;Yogourt Vanille;Iögo;Produits laitiers;3.49;g;650;2025-09-11;https://digital.loblaws.ca/PCX/20324646001_EA/fr/1/20324646001_enfr_front_800.png
+IGA;Boeuf haché maigre;;Viande;17.35;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20065685_KG/fr/1/20065685_enfr_front_800.png
+IGA;Poitrine de poulet;;Viande;18.66;kg;1;2025-09-11;https://digital.loblaws.ca/PCX/20708835_KG/fr/1/20708835_enfr_front_800.png
+IGA;Craquelins Vinta;Dare;Grignotines;2.97;g;225;2025-09-11;https://digital.loblaws.ca/PCX/21520701_EA/fr/1/5565363214_fr_front_centre_marketing_GS1_Ecommerce_800.png
+IGA;Soupe Tomates;Campbell's;Conserves;1.43;ml;284;2025-09-11;https://digital.loblaws.ca/PCX/20301355001_EA/fr/1/20301355001_enfr_front_800.png
+IGA;Jus d'orange;Tropicana;Jus;7.87;L;2.63;2025-09-11;https://digital.loblaws.ca/PCX/20808238_EA/fr/1/20808238_enfr_front_800.png
+IGA;Spaghetti;Catelli;Épicerie;3.29;g;500;2025-09-11;https://digital.loblaws.ca/PCX/21104046_EA/fr/1/21104046_enfr_front_800.png
+IGA;Pain blanc tranché;Pom;Boulangerie;4.45;g;675;2025-09-11;https://digital.loblaws.ca/PCX/21357392_EA/fr/1/21357392_enfr_front_800.png
